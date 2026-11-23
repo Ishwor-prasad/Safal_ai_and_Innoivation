@@ -82,6 +82,7 @@ export const Footer: React.FC<FooterProps> = ({ setConsultModalOpen }) => {
               <li><a href="#about" className="hover:text-white transition-colors block">About Us</a></li>
               <li><a href="#team" className="hover:text-white transition-colors block">Our Team</a></li>
               <li><a href="#contact" className="hover:text-white transition-colors block">Contact</a></li>
+              <li><a href="https://natds.safalai.com.np" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors block">NATDS — Corporate Training</a></li>
               <li><button onClick={() => setConsultModalOpen(true)} className="hover:text-white transition-colors text-left bg-transparent border-none p-0 cursor-pointer">Book Consultation</button></li>
             </ul>
           </div>
