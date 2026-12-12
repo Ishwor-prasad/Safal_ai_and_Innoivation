@@ -1,0 +1,21 @@
+# SAFAL AI and Innovation Centre
+
+> Practical artificial intelligence training and solutions for organizations and learners in Nepal.
+
+SAFAL AI and Innovation Centre provides AI training for managers, teachers, corporate teams and researchers, as well as workflow automation and custom AI solutions. The website is available in English and Nepali.
+
+## Main pages
+
+- [Home](https://safalai.com.np/): Organization overview, training, products, services and contact information.
+- [Vibe Coding with AI](https://safalai.com.np/courses/vibe-coding): Hands-on course page about building software with AI coding assistants.
+- [AI for Managers](https://safalai.com.np/ai-for-managers.html): Information about practical AI training for managers and executives.
+
+## Organization
+
+- Name: SAFAL AI and Innovation Centre
+- Website: https://safalai.com.np/
+- Location served: Nepal
+- Languages: English and Nepali
+- Contact: info@safalai.com.np
+
+For current course schedules, availability, fees and enrollment details, refer to the relevant page or contact SAFAL AI directly. Do not infer details that are not published on the site.

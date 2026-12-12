@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { translations } from "./translations";
 import { useNavigation } from "./hooks/useNavigation";
 import { useConsultationModal } from "./hooks/useConsultationModal";
@@ -21,6 +21,48 @@ export function App() {
   const chat = useChatbot();
 
   const t = translations[nav.language] || translations.en;
+
+  useEffect(() => {
+    const pages: Record<string, { title: string; description: string; index: boolean }> = {
+      "/": {
+        title: "SAFAL AI | Practical AI Training and Solutions in Nepal",
+        description: "Practical AI training for managers, teachers, corporate teams and researchers in Nepal, alongside workflow automation and custom AI solutions.",
+        index: true,
+      },
+      "/courses/vibe-coding": {
+        title: "Vibe Coding with AI Course in Nepal | SAFAL AI",
+        description: "Learn to build software with AI coding assistants through hands-on projects, prompt engineering and AI-first pair programming.",
+        index: true,
+      },
+      "/certificates": {
+        title: "Certificate Verification | SAFAL AI",
+        description: "Verify a SAFAL AI training certificate.",
+        index: false,
+      },
+    };
+    const page = pages[nav.path] ?? {
+      title: "Page Not Found | SAFAL AI",
+      description: "The requested page could not be found.",
+      index: false,
+    };
+    const canonicalUrl = `https://safalai.com.np${nav.path === "/" ? "/" : nav.path}`;
+
+    document.title = page.title;
+    const setMeta = (selector: string, attribute: string, value: string) => {
+      const element = document.head.querySelector<HTMLMetaElement>(selector);
+      if (element) element.setAttribute(attribute, value);
+    };
+    setMeta('meta[name="description"]', "content", page.description);
+    setMeta('meta[name="robots"]', "content", page.index ? "index, follow, max-image-preview:large" : "noindex, follow");
+    setMeta('meta[property="og:title"]', "content", page.title);
+    setMeta('meta[property="og:description"]', "content", page.description);
+    setMeta('meta[property="og:url"]', "content", canonicalUrl);
+    setMeta('meta[property="twitter:title"]', "content", page.title);
+    setMeta('meta[property="twitter:description"]', "content", page.description);
+    setMeta('meta[property="twitter:url"]', "content", canonicalUrl);
+    const canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (canonical) canonical.href = canonicalUrl;
+  }, [nav.path]);
 
   const renderNotFoundPage = () => (
     <div className="min-h-[70vh] flex flex-col items-center justify-center text-center p-8">
