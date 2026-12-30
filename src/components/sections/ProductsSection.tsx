@@ -20,6 +20,8 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
     cta: string;
     href?: string;
     target?: string;
+    demoHref?: string;
+    demoLabel?: string;
     onClick?: () => void;
   }
 
@@ -70,14 +72,16 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
     },
     {
       icon: FileDown,
-      status: "New",
-      statusStyle: "bg-brand-muted text-brand-dark border-brand-border",
+      status: "Seat booking open",
+      statusStyle: "bg-brand text-white border-brand",
       name: "AI for Managers",
-      tagline: "8-session program for teams",
-      description: "Turn AI from a curiosity into part of how your team runs — no coding, no technical background required.",
+      tagline: "7-day program · Friday free demo · starts Sunday",
+      description: "Seat booking open: Friday free demo, then seven hands-on days starting Sunday. NPR 2,999 per participant. Bilingual English & नेपाली documentation.",
       cta: "View course documentation",
       href: "/ai-for-managers.html",
       target: "_blank",
+      demoHref: "https://chat.whatsapp.com/EmrAfTFdcFBCjIF5S67PkO",
+      demoLabel: "Join demo group",
       onClick: undefined
     }
   ];
@@ -137,6 +141,17 @@ export const ProductsSection: React.FC<ProductsSectionProps> = ({
                     {p.cta}
                     <ArrowRight className="h-3.5 w-3.5" />
                   </button>
+                )}
+                {p.demoHref && (
+                  <a
+                    href={p.demoHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 inline-flex items-center gap-1.5 text-xs font-semibold text-brand-dark hover:text-brand"
+                  >
+                    {p.demoLabel ?? "Join demo group"}
+                    <ArrowRight className="h-3 w-3" />
+                  </a>
                 )}
               </div>
             </div>

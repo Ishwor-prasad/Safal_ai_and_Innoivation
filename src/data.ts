@@ -239,16 +239,15 @@ export const TRAINING_PROGRAMS: TrainingProgram[] = [
     id: "prog-managers",
     title: "AI for Managers & Executives",
     target: "Managers, team leads & operations staff",
-    duration: "8-Session Program (2 hrs each)",
+    duration: "7-Day Practical Program · starts Sunday (Friday free demo)",
     syllabus: [
-      "AI landscape & mindset: map your real week into Do / Delegate / Automate / Eliminate",
-      "Communicating with AI: build a reusable manager prompt library",
-      "Docs, meetings & knowledge: an 'ask my documents' workflow",
-      "Data & decision making: one-page AI Decision Briefs with evidence and options",
-      "Workflow & automation: one real recurring process rebuilt and tested live",
-      "Managing an AI-powered team: security, data-leak risk, bias & a one-page AI policy",
-      "Strategy: a week-by-week 30-Day AI Implementation Roadmap",
-      "Tools lab: task boards, team chat (MCP) & native AI integrations wired into your stack"
+      "AI mindset for managers: map your real week into Do / Delegate / Automate / Eliminate",
+      "Communicating & working with AI: build a reusable manager prompt library",
+      "Documents, meetings & knowledge: an 'ask my documents' workflow",
+      "Data & decision making: business data, budgeting and one-page AI Decision Briefs",
+      "AI workflow & automation: task boards, CRM, Google Forms and Apps Script",
+      "Managing an AI-powered team: security, ethics, verification and a one-page Team AI Playbook",
+      "AI strategy: a reviewed week-by-week 30-Day AI Implementation Roadmap"
     ]
   },
   {

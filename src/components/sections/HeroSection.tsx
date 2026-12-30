@@ -12,8 +12,39 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
   handleNavClick,
   setConsultModalOpen
 }) => {
+  const announcement = t.announcement;
+  const demoGroupUrl = "https://chat.whatsapp.com/EmrAfTFdcFBCjIF5S67PkO";
+  const reserveUrl = "https://wa.me/9779747887484?text=" + encodeURIComponent("Hi NATDS! Seat booking for AI for Managers — Friday free demo and Sunday 7-day training.");
+
   return (
     <section id="hero" className="relative bg-white pt-28 pb-20 sm:pt-36 sm:pb-24 overflow-hidden">
+      {announcement && (
+        <div className="border-b border-brand-border bg-brand-muted/70">
+          <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-5 gap-y-2 px-4 py-2.5 text-sm sm:px-6 lg:px-8">
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-brand px-2.5 py-0.5 text-xs font-semibold text-white">
+                <span className="h-1.5 w-1.5 rounded-full bg-white" aria-hidden="true" />
+                {announcement.badge}
+              </span>
+              <a href="/ai-for-managers.html" target="_blank" rel="noopener noreferrer" className="font-semibold text-gray-900 hover:text-brand-dark">
+                {announcement.title}
+              </a>
+              <span className="text-gray-700">{announcement.detail}</span>
+            </div>
+            <div className="flex flex-wrap items-center gap-3">
+              <a href={demoGroupUrl} target="_blank" rel="noopener noreferrer" className="rounded-full border border-brand px-3 py-1 text-xs font-bold text-brand-dark hover:bg-brand hover:text-white transition-colors">
+                {announcement.demo}
+              </a>
+              <a href={reserveUrl} target="_blank" rel="noopener noreferrer" className="rounded-full bg-brand px-3 py-1 text-xs font-bold text-white hover:bg-brand-dark transition-colors">
+                {announcement.reserve}
+              </a>
+              <a href="/ai-for-managers.pdf" target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-dark underline underline-offset-4 hover:text-brand">
+                {announcement.doc}
+              </a>
+            </div>
+          </div>
+        </div>
+      )}
       {/* Soft abstract depth — same art language as the rest of the page */}
       <div className="blob h-96 w-96 top-[-6rem] right-[-4rem] bg-brand-muted opacity-60" />
       <div className="blob h-72 w-72 bottom-[-8rem] left-[-5rem] bg-brand-border opacity-50" />

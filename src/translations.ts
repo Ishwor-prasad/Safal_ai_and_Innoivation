@@ -290,16 +290,15 @@ export const TRAINING_PROGRAMS_NE: TrainingProgram[] = [
     id: "prog-managers",
     title: "व्यवस्थापक र कार्यकारीहरूको लागि AI",
     target: "व्यवस्थापक, टोली प्रमुख र प्रशासनिक कर्मचारीहरू",
-    duration: "८-सत्रको कार्यक्रम (प्रति सत्र २ घण्टा)",
+    duration: "७-दिने प्रयोगात्मक कार्यक्रम · आइतबारदेखि सुरु (शुक्रबार निःशुल्क डेमो)",
     syllabus: [
-      "AI परिदृश्य र मानसिकता: आफ्नो हप्तालाई Do / Delegate / Automate / Eliminate मा मिलाउने",
-      "AI सँग सञ्चार गर्ने: पुन: प्रयोगयोग्य व्यवस्थापक प्रम्प्ट लाइब्रेरी बनाउने",
+      "व्यवस्थापकका लागि AI सोच: आफ्नो हप्तालाई Do / Delegate / Automate / Eliminate मा मिलाउने",
+      "AI सँग सञ्चार र काम: पुन: प्रयोगयोग्य व्यवस्थापक प्रम्प्ट लाइब्रेरी बनाउने",
       "कागजात, बैठक र ज्ञान: 'आफ्ना कागजातहरू सोध्ने' कार्यप्रवाह",
-      "डाटा र निर्णय: प्रमाण र विकल्प सहितको एक-पृष्ठ AI निर्णय ब्रीफ",
-      "कार्यप्रवाह र स्वचालन: एउटा वास्तविक दोहोरिने प्रक्रिया पुनर्निर्माण गरी परीक्षण",
-      "AI-संचालित टोली व्यवस्थापन: सुरक्षा, डाटा स्राव जोखिम, पूर्वाग्रह र एक-पृष्ठ AI नीति",
-      "रणनीति: हप्ता-हप्ताको ३०-दिने AI कार्यान्वयन मार्गचित्र",
-      "उपकरण प्रयोगशाला: टास्क बोर्ड, टोली च्याट (MCP) र नेटिभ AI एकीकरणहरू"
+      "डाटा र निर्णय: व्यवसाय डेटा, बजेट तुलना र एक-पृष्ठ AI निर्णय ब्रीफ",
+      "AI कार्यप्रवाह र स्वचालन: टास्क बोर्ड, CRM, Google Forms र Apps Script",
+      "AI-संचालित टोली व्यवस्थापन: सुरक्षा, नैतिकता, प्रमाणीकरण र एक-पृष्ठ टोली AI मार्गदर्शिका",
+      "AI रणनीति: समीक्षा गरिएको हप्ता-हप्ताको ३०-दिने AI कार्यान्वयन मार्गचित्र"
     ]
   },
   {
@@ -575,6 +574,14 @@ export const translations: Record<string, any> = {
       heading: "Pick your path — we'll handle the rest",
       subheading: "Three ways to work with us, each with its own clear starting point.",
       fallbackCta: "Not sure which path? Book a free consultation"
+    },
+    announcement: {
+      badge: "Seat booking open",
+      title: "AI for Managers",
+      detail: "Friday free demo · Sunday 7-day training starts · NPR 2,999",
+      demo: "Join demo group",
+      reserve: "Reserve your seat",
+      doc: "Course guide (EN/NE)"
     }
   },
   ne: {
@@ -591,6 +598,14 @@ export const translations: Record<string, any> = {
       heading: "आफ्नो मार्ग रोज्नुहोस् — बाँकी हामी मिलाउँछौं",
       subheading: "हामीसँग काम गर्ने तीन तरिका, प्रत्येकको आफ्नै स्पष्ट सुरुवात बिन्दु।",
       fallbackCta: "कुन मार्ग उपयुक्त यकिन छैन? निःशुल्क परामर्श बुक गर्नुहोस्"
+    },
+    announcement: {
+      badge: "सिट बुकिङ खुला",
+      title: "AI for Managers",
+      detail: "शुक्रबार निःशुल्क डेमो · आइतबारदेखि ७-दिने तालिम · NPR २,९९९",
+      demo: "डेमो समूहमा जोडिनुहोस्",
+      reserve: "सिट बुक गर्नुहोस्",
+      doc: "कोर्स विवरण (EN/NE)"
     }
   }
 };

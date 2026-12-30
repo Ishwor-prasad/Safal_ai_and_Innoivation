@@ -8,7 +8,8 @@ SAFAL AI and Innovation Centre provides AI training for managers, teachers, corp
 
 - [Home](https://safalai.com.np/): Organization overview, training, products, services and contact information.
 - [Vibe Coding with AI](https://safalai.com.np/courses/vibe-coding): Hands-on course page about building software with AI coding assistants.
-- [AI for Managers](https://safalai.com.np/ai-for-managers.html): Information about practical AI training for managers and executives.
+- [AI for Managers](https://safalai.com.np/ai-for-managers.html): Seven-day practical AI program for managers and executives (English and नेपाली). Seat booking open: Friday free demo, seven-day training starting Sunday, NPR 2,999 per participant. Join the demo WhatsApp group at https://chat.whatsapp.com/EmrAfTFdcFBCjIF5S67PkO or reserve via +977 974-7887484.
+- [AI for Managers Course Documentation (PDF)](https://safalai.com.np/ai-for-managers.pdf): Full bilingual English and Nepali seven-day course documentation, curriculum, instructors, fee and enrollment steps.
 
 ## Organization
 
